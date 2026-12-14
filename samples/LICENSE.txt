@@ -1,0 +1,4 @@
+Guitar Audio Samples Attribution
+Source: FluidR3_GM SoundFont (acoustic_guitar_steel & electric_guitar_clean)
+Distributed via gleitz/midi-js-soundfonts under MIT / CC-BY-3.0 license.
+Original SoundFont by Frank Wen (FluidR3_GM, MIT License).
